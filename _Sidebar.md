@@ -4,4 +4,3 @@
 - [RPG Classes](RPG-Classes)
 - [Towny Basics](Towny-Basics)
 - [Commands](Commands)
-- [World Overview & Systems](world-overview-systems)
