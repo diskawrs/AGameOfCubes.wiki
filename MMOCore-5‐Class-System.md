@@ -1,17 +1,68 @@
 # MMOCore 5-Class System - Complete Design Document v2
 
-## Table of Contents
-1. [Design Philosophy](#design-philosophy)
-2. [Progression Options Comparison](#progression-options-comparison)
-3. [Final Choice: Option B (50/50 Split)](#final-choice-option-b-5050-split)
-4. [Attributes System](#attributes-system)
-5. [Skill Tree System](#skill-tree-system)
-6. [Skills System](#skills-system)
-7. [Class Overviews](#class-overviews)
-8. [Detailed Class Breakdowns](#detailed-class-breakdowns)
-9. [Trigger Configuration](#trigger-configuration)
-10. [Gear Integration](#gear-integration)
-11. [Balance Summary](#balance-summary)
+# Table of Contents
+
+- [Design Philosophy](#design-philosophy)
+  - [RPG Comparison](#rpg-comparison)
+  - [Our Target](#our-target)
+  - [Core Principles](#core-principles)
+
+- [Progression Options Comparison](#progression-options-comparison)
+  - [Option: EASY (Original)](#option-easy-original)
+  - [Option A: Moderate](#option-a-moderate)
+  - [Option B: Balanced — Recommended](#option-b-balanced--recommended)
+  - [Option C: Grindy](#option-c-grindy)
+  - [Side-by-Side Comparison](#side-by-side-comparison)
+  - [Visual Comparison: Progression Curves](#visual-comparison-progression-curves)
+
+- [Final Choice: Option B](#final-choice-option-b-5050-split)
+
+- [Attributes System](#attributes-system)
+  - [Default MMOCore Attributes](#default-mmocore-attributes)
+  - [At Max Investment](#at-max-investment-40-points)
+  - [Point Progression](#point-progression-option-b)
+  - [Attribute Priority by Class](#attribute-priority-by-class)
+
+- [Skill Tree System](#skill-tree-system)
+  - [Structure](#structure)
+  - [Point Progression](#point-progression-option-b-1)
+  - [General Tree](#general-tree-all-classes)
+  - [Class Trees](#class-trees)
+
+- [Skills System](#skills-system)
+  - [Skill Unlock Progression](#skill-unlock-progression-option-b)
+  - [Skill Slots](#skill-slots-quest-locked)
+  - [Skills per Class](#skills-per-class)
+
+- **Class Overviews**
+  - [Warrior](#⚔️-warrior)
+  - [Paladin](#🛡️-paladin)
+  - [Marksman](#🏹-marksman)
+  - [Rogue](#🗡️-rogue)
+  - [Mage](#🔮-mage)
+
+- **Detailed Class Breakdowns**
+  - [Warrior Details](#⚔️-warrior-1)
+  - [Paladin Details](#🛡️-paladin-1)
+  - [Marksman Details](#🏹-marksman-1)
+  - [Rogue Details](#🗡️-rogue-1)
+  - [Mage Details](#🔮-mage-1)
+
+- [Trigger Configuration](#trigger-configuration)
+- [Gear Integration](#gear-integration)
+- [Balance Summary](#balance-summary)
+
+---
+
+### Do you want:
+✅ Clickable anchors cleaned up  
+✅ Emoji-safe section headers removed (for GitHub compatibility)  
+✅ A collapsible `<details>` style TOC  
+or  
+✅ A fully auto-generated TOC pasted at the top of your combined file?
+
+Just say the word.
+
 
 ---
 
