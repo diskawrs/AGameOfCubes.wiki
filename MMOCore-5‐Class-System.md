@@ -40,7 +40,10 @@
 ```
 
 ## Our Target: **50-70% Completion**
-
+- **Attributes**: 33% completion (max 1 of 3)
+- **General Tree**: ~48% completion (3-4 of 7 branches)
+- **Class Tree**: ~67% completion (4-5 of 7 branches)
+- **Skills**: 8 available, only 5 equipped (choice)
 This forces meaningful choices while not being overwhelming:
 - ✅ Can max ONE attribute fully
 - ✅ Can complete SOME general tree branches
@@ -69,6 +72,305 @@ This forces meaningful choices while not being overwhelming:
 
 ---
 
+| Option | Name | Philosophy | At Lvl 50 | Grind Feel |
+|--------|------|------------|-----------|------------|
+| **Old** | Easy | Front-loaded | 75-80% | Minimal after 50 |
+| **A** | Moderate | Slightly front-loaded | 57-60% | Light grind 50-100 |
+| **B** | Balanced | Even split | 50% | Equal effort throughout |
+| **C** | Grindy | Back-loaded | 40-43% | Heavy grind 50-100 |
+
+---
+
+## Option: EASY (Original)
+
+### Distribution
+
+| System | Total | At Lvl 50 | At Lvl 100 | % at 50 |
+|--------|-------|-----------|------------|---------|
+| Skills | 8 | 8 | 8 | **100%** |
+| Attributes | 40 | 32 | 40 | **80%** |
+| General Tree | 10 | 8 | 10 | **80%** |
+| Class Tree | 14 | 10 | 14 | **71%** |
+
+### Pros & Cons
+
+| Pros | Cons |
+|------|------|
+| ✅ Players feel powerful quickly | ❌ Levels 50-100 feel unrewarding |
+| ✅ New player friendly | ❌ No sense of progression late game |
+| ✅ Less frustration | ❌ Too easy, no challenge |
+| ✅ Can experiment early | ❌ Endgame is just "finishing touches" |
+
+### Visual
+
+```
+Level 50 Completion:
+Skills      ████████████████████ 100%
+Attributes  ████████████████░░░░  80%
+General     ████████████████░░░░  80%
+Class Tree  ██████████████░░░░░░  71%
+```
+
+---
+
+## Option A: MODERATE (60/40 Split)
+
+### Distribution
+
+| System | Total | At Lvl 50 | At Lvl 100 | % at 50 |
+|--------|-------|-----------|------------|---------|
+| Skills | 8 | 6 | 8 | **75%** |
+| Attributes | 40 | 24 | 40 | **60%** |
+| General Tree | 10 | 6 | 10 | **60%** |
+| Class Tree | 14 | 8 | 14 | **57%** |
+
+### Pros & Cons
+
+| Pros | Cons |
+|------|------|
+| ✅ Good early progression | ❌ Still somewhat front-loaded |
+| ✅ Endgame has meaning | ❌ 50-100 might feel slower |
+| ✅ Balanced for casual players | ❌ Hardcore players finish too fast |
+| ✅ Most skills available at 50 | ❌ Only 2 skills left to unlock |
+
+### Visual
+
+```
+Level 50 Completion:
+Skills      ███████████████░░░░░  75%
+Attributes  ████████████░░░░░░░░  60%
+General     ████████████░░░░░░░░  60%
+Class Tree  ███████████░░░░░░░░░  57%
+```
+
+### Point Distribution
+
+**Skills:**
+| Level | 1 | 10 | 20 | 30 | 40 | 50 | 70 | 90 |
+|-------|---|----|----|----|----|----|----|-----|
+| Skill # | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+
+**Attributes (40 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 2 levels | 24 |
+| 51-100 | 1 per 3 levels | 16 |
+
+**General Tree (10 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 8 levels | 6 |
+| 51-100 | 1 per 12 levels | 4 |
+
+**Class Tree (14 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 6 levels | 8 |
+| 51-100 | 1 per 8 levels | 6 |
+
+---
+
+## Option B: BALANCED (50/50 Split) ⭐ RECOMMENDED
+
+### Distribution
+
+| System | Total | At Lvl 50 | At Lvl 100 | % at 50 |
+|--------|-------|-----------|------------|---------|
+| Skills | 8 | 5 | 8 | **62%** |
+| Attributes | 40 | 20 | 40 | **50%** |
+| General Tree | 10 | 5 | 10 | **50%** |
+| Class Tree | 14 | 7 | 14 | **50%** |
+
+### Pros & Cons
+
+| Pros | Cons |
+|------|------|
+| ✅ Both halves of leveling matter | ❌ Slower early game |
+| ✅ True sense of progression | ❌ May frustrate impatient players |
+| ✅ Endgame is rewarding | ❌ Takes longer to feel "complete" |
+| ✅ Balanced grind throughout | ❌ Must commit to reach potential |
+| ✅ Encourages long-term play | ❌ Alt characters take time |
+
+### Visual
+
+```
+Level 50 Completion:
+Skills      ████████████░░░░░░░░  62%
+Attributes  ██████████░░░░░░░░░░  50%
+General     ██████████░░░░░░░░░░  50%
+Class Tree  ██████████░░░░░░░░░░  50%
+```
+
+### Point Distribution
+
+**Skills:**
+| Level | 1 | 12 | 25 | 38 | 50 | 65 | 80 | 95 |
+|-------|---|----|----|----|----|----|----|-----|
+| Skill # | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+
+**Attributes (40 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 2.5 levels | 20 |
+| 51-100 | 1 per 2.5 levels | 20 |
+
+**General Tree (10 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 10 levels | 5 |
+| 51-100 | 1 per 10 levels | 5 |
+
+**Class Tree (14 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 7 levels | 7 |
+| 51-100 | 1 per 7 levels | 7 |
+
+---
+
+## Option C: GRINDY (40/60 Split)
+
+### Distribution
+
+| System | Total | At Lvl 50 | At Lvl 100 | % at 50 |
+|--------|-------|-----------|------------|---------|
+| Skills | 8 | 5 | 8 | **62%** |
+| Attributes | 40 | 16 | 40 | **40%** |
+| General Tree | 10 | 4 | 10 | **40%** |
+| Class Tree | 14 | 6 | 14 | **43%** |
+
+### Pros & Cons
+
+| Pros | Cons |
+|------|------|
+| ✅ Endgame is very rewarding | ❌ Early game feels weak |
+| ✅ Long-term engagement | ❌ High player drop-off risk |
+| ✅ Hardcore players love it | ❌ Casual players may quit |
+| ✅ Prestige in max level | ❌ Alt characters are painful |
+
+### Visual
+
+```
+Level 50 Completion:
+Skills      ████████████░░░░░░░░  62%
+Attributes  ████████░░░░░░░░░░░░  40%
+General     ████████░░░░░░░░░░░░  40%
+Class Tree  █████████░░░░░░░░░░░  43%
+```
+
+### Point Distribution
+
+**Skills:**
+| Level | 1 | 12 | 25 | 38 | 50 | 65 | 80 | 95 |
+|-------|---|----|----|----|----|----|----|-----|
+| Skill # | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+
+**Attributes (40 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 3 levels | 16 |
+| 51-100 | 1 per 2 levels | 24 |
+
+**General Tree (10 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 12 levels | 4 |
+| 51-100 | 1 per 8 levels | 6 |
+
+**Class Tree (14 total):**
+| Level Range | Rate | Points |
+|-------------|------|--------|
+| 1-50 | 1 per 8 levels | 6 |
+| 51-100 | 1 per 6 levels | 8 |
+
+---
+
+## Side-by-Side Comparison
+
+### At Level 25
+
+| System | Easy | Moderate | Balanced | Grindy |
+|--------|------|----------|----------|--------|
+| Skills | 4/8 | 3/8 | 2/8 | 2/8 |
+| Attributes | 16/40 | 12/40 | 10/40 | 8/40 |
+| General | 4/10 | 3/10 | 2/10 | 2/10 |
+| Class | 5/14 | 4/14 | 3/14 | 3/14 |
+
+### At Level 50
+
+| System | Easy | Moderate | Balanced | Grindy |
+|--------|------|----------|----------|--------|
+| Skills | 8/8 | 6/8 | 5/8 | 5/8 |
+| Attributes | 32/40 | 24/40 | 20/40 | 16/40 |
+| General | 8/10 | 6/10 | 5/10 | 4/10 |
+| Class | 10/14 | 8/14 | 7/14 | 6/14 |
+
+### At Level 75
+
+| System | Easy | Moderate | Balanced | Grindy |
+|--------|------|----------|----------|--------|
+| Skills | 8/8 | 7/8 | 6/8 | 6/8 |
+| Attributes | 36/40 | 32/40 | 30/40 | 28/40 |
+| General | 9/10 | 8/10 | 7/10 | 7/10 |
+| Class | 12/14 | 11/14 | 10/14 | 10/14 |
+
+### At Level 100
+
+| System | Easy | Moderate | Balanced | Grindy |
+|--------|------|----------|----------|--------|
+| Skills | 8/8 | 8/8 | 8/8 | 8/8 |
+| Attributes | 40/40 | 40/40 | 40/40 | 40/40 |
+| General | 10/10 | 10/10 | 10/10 | 10/10 |
+| Class | 14/14 | 14/14 | 14/14 | 14/14 |
+
+---
+
+## Visual Comparison: Progression Curves
+
+```
+EASY (Original):
+Level:  1─────────25─────────50─────────75─────────100
+Power:  ████████████████████████████████████░░░░░░░░░
+                                        ↑ 80% at 50
+
+MODERATE (Option A):
+Level:  1─────────25─────────50─────────75─────────100
+Power:  ██████████████████████████░░░░░░░░░░░░░░░░░░░
+                              ↑ 60% at 50
+
+BALANCED (Option B): ⭐ CHOSEN
+Level:  1─────────25─────────50─────────75─────────100
+Power:  ████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░
+                        ↑ 50% at 50
+
+GRINDY (Option C):
+Level:  1─────────25─────────50─────────75─────────100
+Power:  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                  ↑ 40% at 50
+```
+
+---
+
+# Final Choice: Option B (50/50 Split)
+
+## Summary
+
+| System | Total | At Lvl 50 | At Lvl 100 | Completion % |
+|--------|-------|-----------|------------|--------------|
+| **Skills** | 8 | 5 | 8 | 62% → 100% |
+| **Attributes** | 40 | 20 | 40 | 50% → 100% |
+| **General Tree** | 10 | 5 | 10 | 50% → 100% |
+| **Class Tree** | 14 | 7 | 14 | 50% → 100% |
+
+## Why Option B?
+
+1. **Fair Progression**: Both halves of the game (1-50 and 51-100) feel equally important
+2. **Rewarding Endgame**: Players still have significant power to gain after 50
+3. **Not Too Harsh**: 50% at halfway is intuitive and fair
+4. **Skill Pacing**: Ultimate abilities unlock at high levels (80, 95) as rewards
+5. **Retention**: Players have reasons to keep playing past 50
+
+---
 # Attributes System
 
 ## Default MMOCore Attributes
