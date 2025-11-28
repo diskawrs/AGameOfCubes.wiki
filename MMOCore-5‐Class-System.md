@@ -1,16 +1,17 @@
-# MMOCore 5-Class System - Complete Design Document
+# MMOCore 5-Class System - Complete Design Document v2
 
 ## Table of Contents
-1. [RPG Comparison & Philosophy](#rpg-comparison--philosophy)
-2. [Progression Systems Overview](#progression-systems-overview)
-3. [Attributes System](#attributes-system)
-4. [Skill Tree System](#skill-tree-system)
-5. [Class Summaries](#class-summaries)
-6. [Detailed Class Breakdowns](#detailed-class-breakdowns)
-7. [Skills Per Class](#skills-per-class)
-8. [Gear Progression Integration](#gear-progression-integration)
-9. [Point Distribution Triggers](#point-distribution-triggers)
-10. [Balance Checklist](#balance-checklist)
+1. [Design Philosophy](#design-philosophy)
+2. [Progression Options Comparison](#progression-options-comparison)
+3. [Final Choice: Option B (50/50 Split)](#final-choice-option-b-5050-split)
+4. [Attributes System](#attributes-system)
+5. [Skill Tree System](#skill-tree-system)
+6. [Skills System](#skills-system)
+7. [Class Overviews](#class-overviews)
+8. [Detailed Class Breakdowns](#detailed-class-breakdowns)
+9. [Trigger Configuration](#trigger-configuration)
+10. [Gear Integration](#gear-integration)
+11. [Balance Summary](#balance-summary)
 
 ---
 
