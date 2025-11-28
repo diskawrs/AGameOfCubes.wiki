@@ -39,12 +39,20 @@
    Freedom      Choices       Path          Build
 ```
 
-## Our Target: **50-70% Completion**
+## Our Target
+
 - **Attributes**: 33% completion (max 1 of 3)
 - **General Tree**: ~48% completion (3-4 of 7 branches)
 - **Class Tree**: ~67% completion (4-5 of 7 branches)
 - **Skills**: 8 available, only 5 equipped (choice)
-This forces meaningful choices while not being overwhelming:
+
+## Core Principles
+
+1. **Meaningful Choices** - Can't have everything
+2. **Class Identity** - Each class feels unique
+3. **Gear Dependency** - Equipment provides ~50% of power
+4. **Grind Curve** - Progression slows at higher levels
+
 - ✅ Can max ONE attribute fully
 - ✅ Can complete SOME general tree branches
 - ✅ Can complete MOST class tree branches
