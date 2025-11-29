@@ -413,18 +413,24 @@ Power:  ██████████████░░░░░░░░░░
 
 ---
 
-# Final Choice: Option B (50/50 Split)
+# Final Choice: Option B/C Mixture (50/50 Split)
 
 ## Summary
+| System | At Level 50 | At Level 100 | Rate |
+|--------|-------------|--------------|------|
+| **Skills** | 5/8 (62%) | 8/8 (100%) | Unlock at 1, 5, 12, 22, 34, 46, 54, 60 |
+| **Attributes** | 20/40 (50%) | 40/40 (100%) | 2 pts every 5 levels |
+| **General Tree** | 5/10 (50%) | 10/10 (100%) | 1 pt every 10 levels |
+| **Class Tree** | 7/14 (50%) | 14/14 (100%) | 1 pt every 7 levels |
 
-| System | Total | At Lvl 50 | At Lvl 100 | Completion % |
-|--------|-------|-----------|------------|--------------|
-| **Skills** | 8 | 5 | 8 | 62% → 100% |
-| **Attributes** | 40 | 20 | 40 | 50% → 100% |
-| **General Tree** | 10 | 5 | 10 | 50% → 100% |
-| **Class Tree** | 14 | 7 | 14 | 50% → 100% |
+### Skill Slots
+- **4 slots total** (quest-locked, not unlocked by default)
+- 8 skills available per class
+- Players choose which 4 to equip
 
-## Why Option B?
+---
+
+## Why this Option?
 
 1. **Fair Progression**: Both halves of the game (1-50 and 51-100) feel equally important
 2. **Rewarding Endgame**: Players still have significant power to gain after 50
@@ -434,461 +440,122 @@ Power:  ██████████████░░░░░░░░░░
 
 ---
 
-# Attributes System
+## Classes Summary
 
-## Default MMOCore Attributes
-
-```yaml
-strength:
-  name: Strength
-  max-points: 40
-  buff:
-    weapon_damage: 2      # +2 flat per point
-    max_health: 1%        # +1% per point
-
-dexterity:
-  name: Dexterity
-  max-points: 40
-  buff:
-    physical_damage: 1.5  # +1.5% per point
-    projectile_damage: 1  # +1% per point
-    attack_speed: 0.5%    # +0.5% per point
-
-intelligence:
-  name: Intelligence
-  max-points: 40
-  buff:
-    magical_damage: 2     # +2% per point
-    cooldown_reduction: 1 # +1% per point
-```
-
-## At Max Investment (40 Points)
-
-| Attribute | Bonuses |
-|-----------|---------|
-| **Strength** | +80 Weapon Damage, +40% Max Health |
-| **Dexterity** | +60% Physical Damage, +40% Projectile Damage, +20% Attack Speed |
-| **Intelligence** | +80% Magic Damage, +40% Cooldown Reduction |
-
-## Point Progression (Option B)
-
-| Level | Points Earned | Cumulative | % of Max |
-|-------|---------------|------------|----------|
-| 5 | 2 | 2 | 5% |
-| 10 | 2 | 4 | 10% |
-| 15 | 2 | 6 | 15% |
-| 20 | 2 | 8 | 20% |
-| 25 | 2 | 10 | 25% |
-| 30 | 2 | 12 | 30% |
-| 35 | 2 | 14 | 35% |
-| 40 | 2 | 16 | 40% |
-| 45 | 2 | 18 | 45% |
-| 50 | 2 | **20** | **50%** |
-| 55 | 2 | 22 | 55% |
-| 60 | 2 | 24 | 60% |
-| 65 | 2 | 26 | 65% |
-| 70 | 2 | 28 | 70% |
-| 75 | 2 | 30 | 75% |
-| 80 | 2 | 32 | 80% |
-| 85 | 2 | 34 | 85% |
-| 90 | 2 | 36 | 90% |
-| 95 | 2 | 38 | 95% |
-| 100 | 2 | **40** | **100%** |
-
-## Attribute Priority by Class
-
-| Class | Primary | Secondary | Tertiary |
-|-------|---------|-----------|----------|
-| ⚔️ Warrior | **Strength** | Dexterity | Intelligence |
-| 🛡️ Paladin | **Strength** | Intelligence | Dexterity |
-| 🏹 Marksman | **Dexterity** | Intelligence | Strength |
-| 🗡️ Rogue | **Dexterity** | Strength | Intelligence |
-| 🔮 Mage | **Intelligence** | Dexterity | Strength |
-
----
-
-# Skill Tree System
-
-## Structure
-
-- **General Tree**: 7 branches × 3 nodes = 21 nodes (all classes)
-- **Class Tree**: 7 branches × 3 nodes = 21 nodes (class-specific)
-- **Total**: 42 nodes across both trees
-
-## Point Progression (Option B)
-
-### General Tree (10 Points Total)
-
-| Level | Points | Cumulative | % of Tree |
-|-------|--------|------------|-----------|
-| 10 | 1 | 1 | 5% |
-| 20 | 1 | 2 | 10% |
-| 30 | 1 | 3 | 14% |
-| 40 | 1 | 4 | 19% |
-| 50 | 1 | **5** | **24%** |
-| 60 | 1 | 6 | 29% |
-| 70 | 1 | 7 | 33% |
-| 80 | 1 | 8 | 38% |
-| 90 | 1 | 9 | 43% |
-| 100 | 1 | **10** | **48%** |
-
-**At Max (10 pts)**: Can complete 3 full branches + 1 extra node
-
-### Class Tree (14 Points Total)
-
-| Level | Points | Cumulative | % of Tree |
-|-------|--------|------------|-----------|
-| 7 | 1 | 1 | 5% |
-| 14 | 1 | 2 | 10% |
-| 21 | 1 | 3 | 14% |
-| 28 | 1 | 4 | 19% |
-| 35 | 1 | 5 | 24% |
-| 42 | 1 | 6 | 29% |
-| 49 | 1 | **7** | **33%** |
-| 56 | 1 | 8 | 38% |
-| 63 | 1 | 9 | 43% |
-| 70 | 1 | 10 | 48% |
-| 77 | 1 | 11 | 52% |
-| 84 | 1 | 12 | 57% |
-| 91 | 1 | 13 | 62% |
-| 98 | 1 | **14** | **67%** |
-
-**At Max (14 pts)**: Can complete 4 full branches + 2 extra nodes
-
----
-
-## General Tree: All Classes
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Additional EXP | +2% | +3% | +5% | **+10%** |
-| **B** | Max Health | +3% | +5% | +7% | **+15%** |
-| **C** | Health Regen | +8% | +10% | +12% | **+30%** |
-| **D** | Movement Speed | +2% | +3% | +5% | **+10%** |
-| **E** | Cooldown Reduction | +3% | +5% | +7% | **+15%** |
-| **F** | Defense | +2% | +3% | +5% | **+10%** |
-| **G** | Max Resource | +5% | +7% | +8% | **+20%** |
-
----
-
-## Class Trees
-
-### ⚔️ Warrior Tree
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Physical Damage | +3% | +5% | +7% | **+15%** |
-| **B** | Attack Damage | +2 | +3 | +5 | **+10** |
-| **C** | Block Rating | +3% | +5% | +7% | **+15%** |
-| **D** | Block Power | +5% | +7% | +8% | **+20%** |
-| **E** | Knockback Resist | +5% | +8% | +12% | **+25%** |
-| **F** | Lifesteal | +2% | +3% | +3% | **+8%** |
-| **G** | Armor | +3% | +5% | +7% | **+15%** |
-
-### 🛡️ Paladin Tree
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Magic Damage | +3% | +5% | +7% | **+15%** |
-| **B** | Max Health | +5% | +7% | +8% | **+20%** |
-| **C** | Block Rating | +3% | +5% | +7% | **+15%** |
-| **D** | Health Regen | +10% | +15% | +25% | **+50%** |
-| **E** | Mana Regen | +8% | +10% | +12% | **+30%** |
-| **F** | Skill Damage | +2% | +3% | +5% | **+10%** |
-| **G** | Damage Reduction | +2% | +3% | +5% | **+10%** |
-
-### 🏹 Marksman Tree
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Projectile Damage | +3% | +5% | +7% | **+15%** |
-| **B** | Arrow Velocity | +10% | +15% | +25% | **+50%** |
-| **C** | Crit Chance | +2% | +4% | +6% | **+12%** |
-| **D** | Crit Power | +5% | +8% | +12% | **+25%** |
-| **E** | Dodge Rating | +3% | +5% | +7% | **+15%** |
-| **F** | Lifesteal | +1% | +2% | +3% | **+6%** |
-| **G** | Attack Speed | +2% | +3% | +5% | **+10%** |
-
-### 🗡️ Rogue Tree
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Physical Damage | +2% | +4% | +6% | **+12%** |
-| **B** | Attack Speed | +3% | +5% | +7% | **+15%** |
-| **C** | Crit Chance | +3% | +5% | +7% | **+15%** |
-| **D** | Crit Power | +8% | +12% | +15% | **+35%** |
-| **E** | Dodge Rating | +3% | +5% | +7% | **+15%** |
-| **F** | Lifesteal | +1% | +2% | +3% | **+6%** |
-| **G** | Cooldown Reduction | +2% | +4% | +6% | **+12%** |
-
-### 🔮 Mage Tree
-
-| Branch | Stat | Node 1 | Node 2 | Node 3 | Total |
-|--------|------|--------|--------|--------|-------|
-| **A** | Magic Damage | +5% | +7% | +8% | **+20%** |
-| **B** | Spell Crit Chance | +2% | +4% | +6% | **+12%** |
-| **C** | Spell Crit Power | +5% | +8% | +12% | **+25%** |
-| **D** | Max Mana | +8% | +10% | +12% | **+30%** |
-| **E** | Mana Regen | +10% | +12% | +18% | **+40%** |
-| **F** | Spell Vampirism | +2% | +3% | +3% | **+8%** |
-| **G** | Cooldown Reduction | +3% | +5% | +7% | **+15%** |
-
----
-
-# Skills System
-
-## Skill Unlock Progression (Option B)
-
-| Level | Skill # | Tier | Description |
-|-------|---------|------|-------------|
-| **1** | 1 | Wood | Starting ability |
-| **12** | 2 | Wood | Early utility |
-| **25** | 3 | Copper | Core combo piece |
-| **38** | 4 | Copper | Tactical option |
-| **50** | 5 | Silver | Midgame power spike |
-| **65** | 6 | Gold | Advanced technique |
-| **80** | 7 | Gold | Powerful ability |
-| **95** | 8 | Emerald | **Ultimate** |
-
-## Skill Slots (Quest-Locked)
-
-| Slot | Unlock Method |
-|------|---------------|
-| 1 | Class Initiation Quest |
-| 2 | Trial Quest |
-| 3 | Master Quest |
-| 4 | Grand Master Quest |
-| 5 | Legendary Quest |
-
-**Result**: 8 skills available, only 5 can be equipped = meaningful choices
+| Class | Role | Weapon | Resource | Primary Attr | Stellium |
+|-------|------|--------|----------|--------------|----------|
+| ⚔️ **Warrior** | Tank/DPS | Mace | Rage | Strength | 3 / 0.008 |
+| 🛡️ **Paladin** | Healer/Support | Sword+Shield | Mana | STR/INT | 4 / 0.01 |
+| 🏹 **Marksman** | Ranged DPS | Bow | Focus | Dexterity | 5 / 0.012 |
+| 🗡️ **Rogue** | Burst DPS | Daggers | Energy | Dexterity | 5 / 0.015 |
+| 🔮 **Mage** | AoE/Utility | Staff | Mana | Intelligence | 6 / 0.012 |
 
 ---
 
 ## Skills Per Class
 
-### ⚔️ Warrior Skills
-
+### ⚔️ Warrior
 | Level | Skill | Type | Description |
 |-------|-------|------|-------------|
 | 1 | HEAVY_STRIKE | Active | Powerful single hit |
-| 12 | GROUND_SLAM | AoE | Knockback around self |
-| 25 | WAR_CRY | Buff | Damage increase |
-| 38 | CHARGE | Mobility | Rush + stun |
-| 50 | WHIRLWIND | AoE | Spin attack |
-| 65 | SHIELD_BASH | CC | Stun + damage |
-| 80 | BERSERK | Buff | Massive damage boost |
-| 95 | EARTHQUAKE | **Ultimate** | Massive AoE knockdown |
+| 5 | GROUND_SLAM | AoE | Knockback around self |
+| 12 | WAR_CRY | Buff | Damage increase |
+| 22 | TAUNT | Utility | Force aggro |
+| 34 | CHARGE | Mobility | Rush + stun |
+| 46 | WHIRLWIND | AoE | Spin attack |
+| 54 | BERSERK | Buff | Massive damage boost |
+| 60 | EARTHQUAKE | Ultimate | AoE knockdown |
 
-### 🛡️ Paladin Skills
-
+### 🛡️ Paladin
 | Level | Skill | Type | Description |
 |-------|-------|------|-------------|
-| 1 | HOLY_STRIKE | Active | Magic melee attack |
-| 12 | HEAL | Heal | Restore health |
-| 25 | DIVINE_SHIELD | Buff | Invulnerability |
-| 38 | CONSECRATE | AoE | Ground heal/damage |
-| 50 | BLESSING | Party Buff | Increase party stats |
-| 65 | TAUNT | Utility | Force aggro |
-| 80 | HOLY_NOVA | AoE | Burst heal + damage |
-| 95 | RESURRECTION | **Ultimate** | Revive ally |
+| 1 | HOLY_STRIKE | Active | Magic melee |
+| 5 | HEAL | Heal | Restore health |
+| 12 | DIVINE_SHIELD | Buff | Invulnerability |
+| 22 | CONSECRATE | AoE | Ground heal/damage |
+| 34 | BLESSING | Party Buff | Increase party stats |
+| 46 | PURIFY | Utility | Remove debuffs |
+| 54 | HOLY_NOVA | AoE | Burst heal + damage |
+| 60 | DIVINE_WRATH | Ultimate | Massive holy AoE |
 
-### 🏹 Marksman Skills
-
+### 🏹 Marksman
 | Level | Skill | Type | Description |
 |-------|-------|------|-------------|
-| 1 | FIREBOLT | Active | Ranged fire projectile |
-| 12 | ITEM_THROW | Active | Throw object |
-| 25 | SWIFTNESS | Buff | Speed boost |
-| 38 | SLOW | Debuff | Enemy slow |
-| 50 | LIGHT_DASH | Mobility | Dash through enemies |
-| 65 | BLINK | Mobility | Short teleport |
-| 80 | FIRE_METEOR | AoE | Meteor strike |
-| 95 | DEATH_MARK | **Ultimate** | DoT + slow hex |
+| 1 | FIREBOLT | Active | Fire projectile |
+| 5 | PIERCING_SHOT | Active | Multi-hit arrow |
+| 12 | SWIFTNESS | Buff | Speed boost |
+| 22 | SLOW | Debuff | Enemy slow |
+| 34 | DISENGAGE | Mobility | Leap back + slow |
+| 46 | FIRE_METEOR | AoE | Meteor strike |
+| 54 | DEATH_MARK | Debuff | DoT + damage amp |
+| 60 | SNIPER_SHOT | Ultimate | Long range burst |
 
-### 🗡️ Rogue Skills
-
+### 🗡️ Rogue
 | Level | Skill | Type | Description |
 |-------|-------|------|-------------|
 | 1 | DEEP_WOUND | Active | Bleed DoT |
-| 12 | SNEAKY_PICKY | Passive | Stealth damage bonus |
-| 25 | BACKSTAB | Active | Bonus from behind |
-| 38 | EMPOWERED_ATTACK | Active | Charged strike |
-| 50 | FURTIVE_STRIKE | Active | Teleport + strike |
-| 65 | EVADE | Mobility | Dodge with i-frames |
-| 80 | COMBO_ATTACK | Active | Rapid multi-hit |
-| 95 | SHADOW_VEIL | **Ultimate** | Invisibility |
+| 5 | SNEAKY_PICKY | Passive | Stealth damage |
+| 12 | BACKSTAB | Active | Bonus from behind |
+| 22 | EMPOWERED_ATTACK | Active | Charged strike |
+| 34 | FURTIVE_STRIKE | Active | Teleport + strike |
+| 46 | EVADE | Mobility | Dodge with i-frames |
+| 54 | COMBO_ATTACK | Active | Rapid multi-hit |
+| 60 | SHADOW_VEIL | Ultimate | Invisibility |
 
-### 🔮 Mage Skills
-
+### 🔮 Mage
 | Level | Skill | Type | Description |
 |-------|-------|------|-------------|
 | 1 | ARCANE_BOLT | Active | Magic projectile |
-| 12 | FROST_NOVA | AoE | Freeze nearby |
-| 25 | TELEPORT | Mobility | Blink |
-| 38 | FIREBALL | Active | Explosive fire |
-| 50 | SLOW_FIELD | CC | AoE slow zone |
-| 65 | ARCANE_SHIELD | Buff | Damage shield |
-| 80 | BLIZZARD | AoE | Sustained AoE |
-| 95 | PARTY_TELEPORT | **Ultimate** | Teleport party |
+| 5 | FROST_NOVA | AoE | Freeze nearby |
+| 12 | TELEPORT | Mobility | Blink |
+| 22 | FIREBALL | Active | Explosive fire |
+| 34 | SLOW_FIELD | CC | AoE slow zone |
+| 46 | ARCANE_SHIELD | Buff | Damage shield |
+| 54 | BLIZZARD | AoE | Sustained AoE |
+| 60 | PARTY_TELEPORT | Ultimate | Group teleport |
 
 ---
 
-# Class Overviews
+## Skill Trees
 
-| Class | Role | Weapon | Armor | Resource | Primary Attr |
-|-------|------|--------|-------|----------|--------------|
-| ⚔️ **Warrior** | Melee DPS | Mace | Heavy | Rage | Strength |
-| 🛡️ **Paladin** | Tank/Healer | Sword+Shield | Heavy | Mana | Strength |
-| 🏹 **Marksman** | Ranged DPS | Bow | Light | Focus | Dexterity |
-| 🗡️ **Rogue** | Burst DPS | Daggers | Light | Energy | Dexterity |
-| 🔮 **Mage** | AoE/Utility | Staff | Cloth | Mana | Intelligence |
+### General Tree (All Classes)
+| Branch | Stat | Total Bonus |
+|--------|------|-------------|
+| Experience | Additional EXP | +10% |
+| Vitality | Max Health | +15% |
+| Recovery | Health Regen | +30% |
+| Agility | Movement Speed | +10% |
+| Haste | Cooldown Reduction | +15% |
+| Fortitude | Defense | +10% |
+| Reserves | Max Resource | +20% |
 
----
-
-# Detailed Class Breakdowns
-
-## ⚔️ Warrior
-
-**Fantasy**: Brute force fighter, knocking enemies around with massive damage.
-
-### Base Stats
-
-| Stat | Base | Per Level | Max (100) |
-|------|------|-----------|-----------|
-| Max Health | 22 | +0.2 | 42 |
-| Health Regen | 0.15 | +0.005 | 0.65 |
-| Max Rage | 20 | +0.3 | 50 |
-| Movement Speed | 0.095 | 0 | 0.095 |
-| Attack Damage | 2 | +0.05 | 7 |
-| Attack Speed | 3.8 | 0 | 3.8 |
+### Class-Specific Trees
+Each class has 7 branches × 3 nodes = 21 nodes
+With 14 points max, you can complete ~67% of tree
 
 ---
 
-## 🛡️ Paladin
+## Base Stats (All Halved)
 
-**Fantasy**: Holy warrior protecting allies and smiting evil.
+### Health Regeneration (Halved)
+| Class | Base | Max (Lvl 100) |
+|-------|------|---------------|
+| Warrior | 0.075 | 0.325 |
+| Paladin | 0.1 | 0.5 |
+| Marksman | 0.05 | 0.2 |
+| Rogue | 0.04 | 0.14 |
+| Mage | 0.04 | 0.14 |
 
-### Base Stats
-
-| Stat | Base | Per Level | Max (100) |
-|------|------|-----------|-----------|
-| Max Health | 24 | +0.3 | 54 |
-| Health Regen | 0.2 | +0.008 | 1.0 |
-| Max Mana | 25 | +0.5 | 75 |
-| Mana Regen | 0.2 | +0.01 | 1.2 |
-| Movement Speed | 0.09 | 0 | 0.09 |
-| Attack Damage | 1.5 | +0.03 | 4.5 |
-| Defense | 5% | +0.1% | 15% |
-
----
-
-## 🏹 Marksman
-
-**Fantasy**: Precise ranged fighter picking off enemies from distance.
-
-### Base Stats
-
-| Stat | Base | Per Level | Max (100) |
-|------|------|-----------|-----------|
-| Max Health | 18 | 0 | 18 |
-| Health Regen | 0.1 | +0.003 | 0.4 |
-| Max Focus | 20 | +0.4 | 60 |
-| Focus Regen | 0.15 | +0.008 | 0.95 |
-| Movement Speed | 0.11 | 0 | 0.11 |
-| Projectile Damage | 1 | +0.1 | 11 |
-| Dodge Rating | 5% | +0.05% | 10% |
-
----
-
-## 🗡️ Rogue
-
-**Fantasy**: Stealthy assassin dealing devastating critical hits.
-
-### Base Stats
-
-| Stat | Base | Per Level | Max (100) |
-|------|------|-----------|-----------|
-| Max Health | 16 | 0 | 16 |
-| Health Regen | 0.08 | +0.002 | 0.28 |
-| Max Energy | 25 | +0.3 | 55 |
-| Energy Regen | 0.25 | +0.01 | 1.25 |
-| Movement Speed | 0.105 | 0 | 0.105 |
-| Attack Speed | 4.2 | +0.02 | 6.2 |
-| Crit Chance | 5% | +0.1% | 15% |
-| Crit Power | 50% | +0.2% | 70% |
-
----
-
-## 🔮 Mage
-
-**Fantasy**: Master of arcane arts with devastating AoE spells.
-
-### Base Stats
-
-| Stat | Base | Per Level | Max (100) |
-|------|------|-----------|-----------|
-| Max Health | 16 | 0 | 16 |
-| Health Regen | 0.08 | +0.002 | 0.28 |
-| Max Mana | 35 | +0.8 | 115 |
-| Mana Regen | 0.25 | +0.015 | 1.75 |
-| Movement Speed | 0.1 | 0 | 0.1 |
-| Magic Damage | 5% | +0.2% | 25% |
-| Spell Crit Chance | 5% | +0.1% | 15% |
-
----
-
-# Trigger Configuration
-
-## Complete YAML Configuration
-
-```yaml
-triggers:
-  # =========================================
-  # SKILL POINTS
-  # Every level = 1 skill point
-  # Total: 100 at level 100
-  # =========================================
-  level-up:
-    - 'command{format="mmocore admin skill-points give %player% 1"}'
-    - 'sound{sound=ENTITY_PLAYER_LEVELUP}'
-    - 'message{format="&e▲ &7You are now level &e%level%&7!"}'
-
-  # =========================================
-  # ATTRIBUTE POINTS
-  # Every 5 levels = 2 points
-  # Total: 40 at level 100 (can max 1 of 3)
-  # =========================================
-  level-up-5:
-    - 'command{format="mmocore admin attribute-points give %player% 2"}'
-    - 'message{format="&b★ &7You gained &b2 Attribute Points&7!"}'
-
-  # =========================================
-  # GENERAL SKILL TREE POINTS
-  # Every 10 levels = 1 point
-  # Total: 10 at level 100 (~48% of tree)
-  # =========================================
-  level-up-10:
-    - 'command{format="mmocore admin skill-tree-points give %player% general 1"}'
-    - 'message{format="&a★ &7You gained a &aGeneral Tree Point&7!"}'
-
-  # =========================================
-  # CLASS SKILL TREE POINTS
-  # Every 7 levels = 1 point
-  # Total: 14 at level 100 (~67% of tree)
-  # =========================================
-  level-up-7:
-    - 'command{format="mmocore admin skill-tree-points give %player% CLASS_NAME 1"}'
-    - 'message{format="&d★ &7You gained a &dClass Tree Point&7!"}'
-
-  # =========================================
-  # CLASS SELECTION
-  # =========================================
-  class-chosen:
-    - 'sound{sound=UI_TOAST_CHALLENGE_COMPLETE}'
-    - 'message{format="&6⟫ &7You are now a &6CLASS_NAME&7!"}'
-```
-
-**Note**: Replace `CLASS_NAME` with the actual class tree ID (warrior, paladin, marksman, rogue, mage).
+### Starting Damage/Crit (Halved)
+| Class | Stat | Value |
+|-------|------|-------|
+| Warrior | Attack Damage | 1 |
+| Paladin | Attack Damage | 0.75 |
+| Marksman | Projectile Damage | 0.5 |
+| Rogue | Crit Chance | 2.5% |
+| Rogue | Crit Power | 25% |
+| Mage | Magic Damage | 2.5% |
+| Mage | Spell Crit | 2.5% |
 
 ---
 
@@ -1008,5 +675,5 @@ triggers:
 
 ---
 
-*Document Version: 2.0*
-*Final Choice: Option B (50/50 Split)*
+*Document Version: 2.1*
+*Final Choice: Option B/C Mixture (50/50 Split)*
