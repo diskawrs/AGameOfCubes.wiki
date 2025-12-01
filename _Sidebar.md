@@ -1,3 +1,4 @@
+- [[Join-the-Team]]
 - [Home](About-This-Project)
 - [Changelog](Changelog)
 - [How To Join](How-To-Join)
