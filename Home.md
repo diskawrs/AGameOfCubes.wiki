@@ -6,6 +6,9 @@ Towny, Denizen, and a love for the golden age of RPGs — from **Baldur’s Gate
 > ⚔️ Adventure • 🏰 Build • ⚙️ Trade • 🌎 Conquer  
 
 ---
+## ✨ Join the Team
+If you'd like to contribute to A Game of Cubes, we accept applications through GitHub.
+👉 [[Join-the-Team]]
 
 ## 🌍 Explore the World
 - 🏕 **[How To Join](How-To-Join)** — connect, register, and start your journey  
