@@ -1,14 +1,13 @@
 Folder PATH listing for volume OS
 Volume serial number is C4AC-8C6F
 C:.
-    About-This-Project.md.md
+    About-This-Project.md
     Changelog.md
-    Commands.md
     Contributing.md
     Home.md
     Join-the-Team.md
     MMOCore-5-Class-System.md
-    Player-registraion.md
+    Player-Registration.md
     RPG-Classes.md
     Rules.md
     structure.txt
