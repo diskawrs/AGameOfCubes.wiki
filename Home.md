@@ -1,36 +1,63 @@
-# 🧱 Welcome to *A Game of Cubes*
+# Welcome to A Game of Cubes
 
-An open-world, community-driven **RPG Minecraft world** built on  
-Towny, Denizen, and a love for the golden age of RPGs — from **Baldur’s Gate** to **EVE Online**.
+This wiki explains **how A Game of Cubes works**.
 
-> ⚔️ Adventure • 🏰 Build • ⚙️ Trade • 🌎 Conquer  
-
----
-## ✨ Join the Team
-If you'd like to contribute to A Game of Cubes, we accept applications through GitHub.
-
-👉 [[Join-the-Team]]
-
-## 🌍 Explore the World
-- 🏕 **[How To Join](How-To-Join)** — connect, register, and start your journey  
-- ⚔️ **[RPG Classes](RPG-Classes)** — choose your path: Warrior, Archer, Mage, or Cleric  
-- 🏘 **[Towny Basics](Towny-Basics)** — claim land, found towns, build nations  
-- 💬 **[Commands](Commands)** — essential player commands  
-- 📜 **[Rules](Rules)** — community guidelines  
-- 🧭 **[Changelog](Changelog)** — major updates and milestones  
+If you’re looking for what the server is, its philosophy, or the overall vision,
+start on the website:
+👉 https://agameofcubes.com
 
 ---
 
-## 🧩 About the Project
-A Game of Cubes is part of the **ProjectGoMad** initiative — an ongoing experiment to blend narrative, exploration, and social world-building inside Minecraft.
+## Start Here
 
-This server runs on:
-- **Towny** for land and community systems  
-- **Denizen** for quest scripting and interactions  
+If you’re new, begin with these pages **in order**:
 
-
-Regular dev logs and technical notes are maintained privately in the [PrivateHub repository](https://github.com/diskawrs/privatehub/wiki).
+- [[Home]]
+- [[Rules]]
+- [[Player-Registration]]
+- [[Towny-Basics]]
+- [[Economy]]
 
 ---
 
-> “The fun of an RPG wasn’t the graphics — it was the friends you made while chasing dragons.”
+## Core Gameplay
+
+- [[RPG-Classes]] — Warrior, Archer, Mage, Cleric
+- [[World-Overview-and-Systems]] — how the world is structured
+- [[MMOCore-5-Class-System]] — deeper mechanics
+
+---
+
+## Towns & Land
+
+- [[Towny-Basics]] — claims, towns, nations
+- [[Economy]] — Bits & Cubits, upkeep, trade
+
+---
+
+## Reference
+
+- [[Commands]] — essential player commands
+- [[Rules]] — community guidelines
+- [[Changelog]] — major updates and milestones
+
+---
+
+## Project & Contribution
+
+- [[About-This-Project]]
+- [[Join-the-Team]]
+- [[Contributing]]
+
+---
+
+### About this Wiki
+
+This wiki is intentionally **practical**.
+
+- No marketing
+- No lore essays
+- No hand-holding
+- Just explanations of how systems work
+
+If something feels slower or more deliberate than other servers, that’s by design.
