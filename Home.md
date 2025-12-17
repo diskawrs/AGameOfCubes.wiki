@@ -1,4 +1,4 @@
-# Welcome to A Game of Cubes
+# 🎲 Welcome to A Game of Cubes
 
 This wiki explains **how A Game of Cubes works**.
 
@@ -8,56 +8,56 @@ start on the website:
 
 ---
 
-## Start Here
+## 📘 Start Here
 
 If you’re new, begin with these pages **in order**:
 
-- [[Home]]
-- [[Rules]]
-- [[Player-Registration]]
-- [[Towny-Basics]]
-- [[Economy]]
+- 🏠 [[Home]]
+- 📜 [[Rules]]
+- 🧾 [[Player-Registration]]
+- 🏘 [[Towny-Basics]]
+- 💰 [[Economy]]
 
 ---
 
-## Core Gameplay
+## ⚔️ Core Gameplay
 
-- [[RPG-Classes]] — Warrior, Archer, Mage, Cleric
-- [[World-Overview-and-Systems]] — how the world is structured
-- [[MMOCore-5-Class-System]] — deeper mechanics
-
----
-
-## Towns & Land
-
-- [[Towny-Basics]] — claims, towns, nations
-- [[Economy]] — Bits & Cubits, upkeep, trade
+- 🛡 [[RPG-Classes]] — Warrior, Archer, Mage, Cleric
+- 🌍 [[World-Overview-and-Systems]] — world structure & systems
+- ⚙️ [[MMOCore-5-Class-System]] — deeper mechanics
 
 ---
 
-## Reference
+## 🏘 Towns & Land
 
-- [[Commands]] — essential player commands
-- [[Rules]] — community guidelines
-- [[Changelog]] — major updates and milestones
-
----
-
-## Project & Contribution
-
-- [[About-This-Project]]
-- [[Join-the-Team]]
-- [[Contributing]]
+- 🏗 [[Towny-Basics]] — claims, towns, nations
+- 💱 [[Economy]] — Bits & Cubits, upkeep, trade
 
 ---
 
-### About this Wiki
+## 📚 Reference
+
+- 💬 [[Commands]] — essential player commands
+- 📜 [[Rules]] — community guidelines
+- 🧭 [[Changelog]] — major updates and milestones
+
+---
+
+## 🧩 Project & Contribution
+
+- 🧠 [[About-This-Project]]
+- ✨ [[Join-the-Team]]
+- 🛠 [[Contributing]]
+
+---
+
+### ℹ️ About this Wiki
 
 This wiki is intentionally **practical**.
 
 - No marketing
 - No lore essays
-- No hand-holding
+- No hand-holding  
 - Just explanations of how systems work
 
 If something feels slower or more deliberate than other servers, that’s by design.
