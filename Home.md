@@ -31,7 +31,7 @@ If you’re new, begin with these pages **in order**:
 ## 🏘 Towns & Land
 
 - 🏗 [[Towny-Basics]] — AGOC towny - why different?
-- 🏗 [[Towny-claim]] - town and plot management
+- 🏗 [[Towny-Claims]] - town and plot management
 - 💱 [[Economy]] — Bits & Cubits, upkeep, trade
 
 ---
