@@ -186,4 +186,5 @@ Overrides **take precedence over all other permission settings**.
 - Defaults are safer than constant per-plot changes  
 - Trust overrides everything except ownership
 
+To continue on town claims: go to 
 More commands and tips: [TownyAdvanced Wiki](https://wiki.townyadvanced.org/)
