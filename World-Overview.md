@@ -1,4 +1,4 @@
-# 🌍 World Overview & Core Systems
+# 🌍 World Overview
 
 This page explains how the **world itself** is structured in **A Game of Cubes**.
 
