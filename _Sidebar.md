@@ -7,6 +7,7 @@
   - [[About-This-Project]]
   - [[Rules]]
   - [[Player-Registration]]
+  - [[World-Overview]]
 </details>
 
 ---
@@ -18,7 +19,7 @@
 
   - [[RPG-Classes]]
   - [[MMOCore-5-Class-System]]
-  - [[World-Overview-and-Systems]]
+
 </details>
 
 ---
@@ -29,6 +30,7 @@
   <summary><strong>Settlements & Play</strong></summary>
 
   - [[Towny-Basics]]
+  - [[Towny-Claims]]
 </details>
 
 ---
