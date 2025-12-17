@@ -7,7 +7,6 @@
   - [[About-This-Project]]
   - [[Rules]]
   - [[Player-Registration]]
-  - [[Join-the-Team]]
 </details>
 
 ---
@@ -30,16 +29,11 @@
   <summary><strong>Settlements & Play</strong></summary>
 
   - [[Towny-Basics]]
-  - [[Player-Registration]]
 </details>
 
 ---
 
-<h2>🛠 Project & Development</h2>
+<h2>💰 Economy</h2>
 
 <details>
-  <summary><strong>Contributing</strong></summary>
-
-  - [[Contributing]]
-  - [[Changelog]]
-</details>
+  <summary><strong>Bits & Cubits</strong></summa
