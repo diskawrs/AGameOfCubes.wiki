@@ -6,7 +6,7 @@ It does not cover gameplay or rules.
 ---
 ### Steps
 - **Join Discord**  
-  https://discord.com/channels/701090828063604796  
+  https://discord.gg/HryarzzuXX
   Read the rules and register your Minecraft username.
 
 - **Add the Server in Minecraft**  
