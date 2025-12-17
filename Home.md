@@ -16,6 +16,7 @@ If you’re new, begin with these pages **in order**:
 - 📜 [[Rules]]
 - 🧾 [[Player-Registration]]
 - 🏘 [[Towny-Basics]]
+- 🌍 [[World-Overview]] — world structure & systems
 - 💰 [[Economy]]
 
 ---
@@ -23,7 +24,7 @@ If you’re new, begin with these pages **in order**:
 ## ⚔️ Core Gameplay
 
 - 🛡 [[RPG-Classes]] — Warrior, Archer, Mage, Cleric
-- 🌍 [[World-Overview-and-Systems]] — world structure & systems
+
 - ⚙️ [[MMOCore-5-Class-System]] — deeper mechanics
 
 ---
