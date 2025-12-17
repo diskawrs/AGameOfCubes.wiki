@@ -30,7 +30,8 @@ If you’re new, begin with these pages **in order**:
 
 ## 🏘 Towns & Land
 
-- 🏗 [[Towny-Basics]] — claims, towns, nations
+- 🏗 [[Towny-Basics]] — AGOC towny - why different?
+- 🏗 [[Towny-claims]] - town and plot management
 - 💱 [[Economy]] — Bits & Cubits, upkeep, trade
 
 ---
