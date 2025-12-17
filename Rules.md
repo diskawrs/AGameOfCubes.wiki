@@ -5,7 +5,15 @@ They are intentionally short.
 
 ---
 
-## Core Rules
+## Purpose
+
+- Protect the community
+- Keep the world playable
+- Set clear behavioural boundaries
+
+---
+
+## Rules
 
 - **Be respectful.**  
   Harassment, hate speech, or personal attacks are not tolerated.
@@ -35,6 +43,7 @@ They are intentionally short.
 Staff are **not here to referee normal gameplay**.
 
 Time is better spent **fixing issues, improving systems, and building content** than moderating:
+
 - Playstyles or metas  
 - Economic decisions or scams  
 - PvP outcomes  
@@ -48,8 +57,11 @@ If it’s not harassment, abuse, or cheating, it’s usually part of the game.
 
 All complaints, issues, and disputes **must be raised via GitHub**.
 
-- 🐞 Bugs, exploits, and technical problems → **GitHub Issues**
-- 💬 Suggestions, concerns, and discussion → **GitHub Discussions**
+- 🐞 Bugs, exploits, and technical problems  
+  👉 https://github.com/diskawrs/AGameOfCubes/issues
+
+- 💬 Suggestions, concerns, and discussion  
+  👉 https://github.com/diskawrs/AGameOfCubes/discussions
 
 Discord is **not** used for issue tracking or complaints.
 Messages sent via Discord may be ignored or redirected.
@@ -65,3 +77,10 @@ This keeps everything visible, searchable, and properly tracked.
 - Staff decisions are final.
 
 This is a long-term world. Actions have consequences.
+
+---
+
+## Related Pages
+
+- [[Economy]]
+- [[Towny-Basics]]
