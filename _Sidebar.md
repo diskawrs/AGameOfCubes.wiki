@@ -8,6 +8,7 @@
   - [[Rules]]
   - [[Player-Registration]]
   - [[World-Overview]]
+  - [[Client‐Side‐Visual‐Mods]]
 </details>
 
 ---
