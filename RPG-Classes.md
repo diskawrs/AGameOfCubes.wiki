@@ -1,3 +1,5 @@
+On hold as I have not had time to balance it properly.
+
 # ⚔️ RPG Classes
 
 The current playable base classes are:
