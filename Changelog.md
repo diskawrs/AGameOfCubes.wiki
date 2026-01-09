@@ -2,6 +2,24 @@
 
 > Mirror of player-facing updates from https://agameofcubes.com/updates.html
 
+## 2026-01-09 — Community Builder Recruitment
+
+- Opened public recruitment for **volunteer builders** via Reddit and Discord
+- Shifted build development to a **community-driven model**
+- Looking for builders with **WorldEdit** and **Axiom** experience
+- **Priority tasks:**
+  - Fix and improve existing terrain
+  - Rework landscape issues
+  - Build new dungeons, structures, and points of interest
+- All RPG systems, mobs, and quest mechanics remain internally managed
+- Hosting continues on a dedicated server
+- Recruitment links added: 
+[GitHub applications](https://github.com/diskawrs/AGameOfCubes/issues/new?template=join-the-team.yml), 
+[project wiki](https://github.com/diskawrs/AGameOfCubes/wiki), 
+[Discord community](https://discord.gg/HryarzzuXX)
+
+> This marks a move toward open collaboration after previous external build efforts did not meet the project’s long-term quality goals.
+
 ## 2025-10-30 —  Faster Updates, Cleaner Deploys
 [Read more](https://agameofcubes.com/updates.html#2025-10-30-faster-updates)
 Today was a “tools and polish” day. We tightened up the way the website and the Minecraft server receive updates, so small changes can be shipped much faster.
