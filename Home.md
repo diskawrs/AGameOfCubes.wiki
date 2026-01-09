@@ -18,7 +18,7 @@ If you’re new, begin with these pages **in order**:
 - 🏘 [[Towny-Basics]]
 - 🌍 [[World-Overview]] — world structure & systems
 - 💰 [[Economy]]
-
+- 🎨 [[Client-Side-Visual-Mods]] — optional visual enhancements
 ---
 
 ## ⚔️ Core Gameplay
