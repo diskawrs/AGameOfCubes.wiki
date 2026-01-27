@@ -19,7 +19,8 @@
   <summary><strong>Classes & Gameplay</strong></summary>
 
   - [[RPG-Classes]]
-  - [[MMOCore-5-Class-System]]
+  - [[Class Skill & Slot Progression]]
+  - [[MMOCore-Six-Class-System]]
 
 </details>
 
