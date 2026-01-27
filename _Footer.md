@@ -8,7 +8,7 @@ Built and maintained by [diskawrs](https://github.com/diskawrs)
 
 [🌐 Website](https://agameofcubes.com) • 
 [💬 Discord](https://discord.gg/HryarzzuXX) • 
-[🎥 Twitch](https://www.twitch.tv/projectgomad) • 
+[🎥 Twitch](https://www.twitch.tv/team/winchworkstudios) • 
 [🐙 GitHub](https://github.com/diskawrs/AGameOfCubes)
 
 <br>
