@@ -1,4 +1,7 @@
 ## Class Skill & Slot Progression
+
+<img width="825" height="545" alt="image" src="https://github.com/user-attachments/assets/1fe9f120-84b5-4f78-a043-ffa5c548b3a9" />
+
 | Level | Unlock |
 |-------|--------|
 | 1 | Skill 1 (Passive) - Auto-equipped |
