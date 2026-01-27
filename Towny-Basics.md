@@ -4,6 +4,7 @@ This page explains how **Towny permissions and protections** work.
 It does not cover politics, economy, or town creation.
 
 Don't worry, there is a menu for everything. 
+
 <img width="430" height="170" alt="image" src="https://github.com/user-attachments/assets/07334386-666d-4983-92b6-858badd1a95c" />
 
 
