@@ -1,6 +1,6 @@
 On hold as I have not had time to balance it properly.
 
-# MMOCore 5-Class System - Complete Design Document v2
+# MMOCore 6-Class System - Complete Design Document v2
 
 # Table of Contents
 
