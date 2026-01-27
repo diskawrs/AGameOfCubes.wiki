@@ -21,8 +21,7 @@ If you’re new, begin with these pages **in order**:
 - 🎨 [[Client-Side-Visual-Mods]] — optional visual enhancements
 ---
 
-## ⚔️ Core Gameplay
-
+## ⚔️ RPG Systems
 - 🛡 [[RPG-Classes]] — Current Classes available
 - 🛡 [[Class-Skill-&-Slot-Progression]] Fixed.
 - ⚙️ [[MMOCore-5-Class-System]] — deeper mechanics ideas.
@@ -30,7 +29,6 @@ If you’re new, begin with these pages **in order**:
 ---
 
 ## 🏘 Towns & Land
-
 - 🏗 [[Towny-Basics]] — AGOC towny - why different?
 - 🏗 [[Towny-Claims]] - town and plot management
 - 💱 [[Economy]] — Bits & Cubits, upkeep, trade
