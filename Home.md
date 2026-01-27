@@ -23,9 +23,9 @@ If you’re new, begin with these pages **in order**:
 
 ## ⚔️ Core Gameplay
 
-- 🛡 [[RPG-Classes]] — Warrior, Archer, Mage, Cleric
-
-- ⚙️ [[MMOCore-5-Class-System]] — deeper mechanics
+- 🛡 [[RPG-Classes]] — Current Classes available
+- 🛡 [[Class-Skill-&-Slot-Progression]] Fixed.
+- ⚙️ [[MMOCore-5-Class-System]] — deeper mechanics ideas.
 
 ---
 
