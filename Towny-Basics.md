@@ -29,6 +29,9 @@ Permissions control what players can do on land.
   View affected items with: `/towny itemuse`
 
 ---
+Town Menu
+
+<img width="860" height="647" alt="image" src="https://github.com/user-attachments/assets/0de495bc-2a89-49a8-bfc4-d47491dbdba4" />
 
 ## Permission Groups
 
