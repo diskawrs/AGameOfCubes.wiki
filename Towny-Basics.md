@@ -31,7 +31,7 @@ Permissions control what players can do on land.
 ---
 Town Menu
 
-<img width="860" height="647" alt="image" src="https://github.com/user-attachments/assets/0de495bc-2a89-49a8-bfc4-d47491dbdba4" />
+<img width="430" height="350" alt="image" src="https://github.com/user-attachments/assets/0de495bc-2a89-49a8-bfc4-d47491dbdba4" />
 
 ## Permission Groups
 
